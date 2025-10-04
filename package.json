@@ -1,0 +1,16 @@
+{
+  "name": "velver-skillcheck-server",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Servidor para el skillcheck de Velver",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "zod": "^3.22.2"
+  }
+}
